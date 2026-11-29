@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:36Z",
+  "updated": "2026-11-29T17:56Z",
   "channels": [
     {
       "key": "makkah",
@@ -103,7 +103,7 @@
       "name": "Ahsan TV",
       "desc": "Kajian sunnah Ahsan TV Indonesia",
       "channelId": "UC6c15GN6fw8ASTBKjODgtcw",
-      "videoId": "f1I_lHAuZQA",
+      "videoId": "PyW0XUVp2ZI",
       "always": false,
       "icon": "fas fa-satellite-dish",
       "color": "ahsan",
