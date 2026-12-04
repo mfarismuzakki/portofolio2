@@ -333,10 +333,66 @@ def presales():
     d.save(OUT / "presales-architecture.svg")
 
 
+def video():
+    d = Diagram(1600, 900, "AI video production · pipeline",
+                "From brief to rendered film",
+                "Video as code: every scene is an HTML composition, so a film can be reviewed, versioned and re-rendered "
+                "like software.")
+    top = 140
+    d.zone(40, top, 300, 600, "1 · Story", "users")
+    d.zone(370, top, 400, 600, "2 · Generate assets", "ai", icon="model", tag="model APIs")
+    d.zone(800, top, 400, 600, "3 · Compose as code", "gov", icon="code", tag="HyperFrames")
+    d.zone(1230, top, 330, 600, "4 · Render & deliver", "data")
+
+    brief = d.row(60, 230, "book", "Brief & script", "message, audience, length", w=260)
+    board = d.row(60, 330, "users", "Storyboard gate", "scene list, approved first", w=260)
+    rec = d.row(60, 450, "client", "App recordings", "Playwright, real app UI", w=260)
+    blur = d.row(60, 550, "code", "Censoring", "scramble + blur all data", w=260)
+    d.row(60, 670, "users", "Review loop", "Studio link, frame snapshots", w=260)
+
+    d.row(390, 230, "model", "Voice-over", "Gemini TTS + Whisper timings", w=360)
+    d.row(390, 330, "model", "Keyframes & characters", "image models, consistent cast", w=360)
+    d.row(390, 430, "model", "Generated shots", "Veo · Kling image-to-video", w=360)
+    d.row(390, 530, "model", "Music & sound", "Lyria score, SFX, ducking", w=360)
+    d.row(390, 630, "model", "Agents do the legwork", "worker agents cut and catalogue", w=360)
+
+    d.box(820, 190, 360, 300, ("Compositions", "HTML · CSS · GSAP timelines"),
+          ["One sub-composition per scene", "Camera moves, push-through transitions",
+           "Word-timed subtitles", "Charts and UI callouts as code", "House style and safe zones",
+           "Seek-safe, deterministic frames"], icon="code")
+    d.row(820, 560, "code", "Lint & frame checks", "snapshots before every render", w=360)
+    d.row(820, 660, "github", "Versioned in Git", "v1 to v28, diff-able edits", w=360)
+
+    render = d.row(1250, 230, "docker", "Headless render", "Chromium frames + ffmpeg", w=290)
+    post = d.row(1250, 340, "code", "ffmpeg finishing", "masks, glow, loudness, encodes", w=290)
+    d.box(1250, 410, 290, 200, ("Deliverables", "one master, many cuts"),
+          ["1080p master", "720p and WhatsApp cuts", "Mobile 9:16 versions", "Posters and stills"],
+          accent="#6b3fd6")
+    d.row(1250, 670, "users", "Audience", "board, customers, field teams", w=290)
+
+    d.edge([brief["b"], board["t"]])
+    d.edge([rec["b"], blur["t"]])
+    d.edge([(320, 330), (355, 330), (355, 230), (390, 230)])
+    d.edge([(750, 230), (790, 230), (790, 260), (820, 260)])
+    d.edge([(750, 330), (790, 330), (790, 320), (820, 320)])
+    d.edge([(750, 430), (790, 430), (790, 380), (820, 380)])
+    d.edge([(750, 530), (800, 530), (800, 440), (820, 440)])
+    d.edge([(320, 550), (355, 550), (355, 760), (785, 760), (785, 470), (820, 470)], "screen recordings",
+           at=(570, 760))
+    d.edge([(1000, 490), (1000, 525)])
+    d.edge([(1180, 560), (1215, 560), (1215, 230), (1250, 230)], "render", at=(1215, 400))
+    d.edge([render["b"], post["t"]])
+    d.edge([(1395, 375), (1395, 410)])
+    d.edge([(1395, 610), (1395, 635)])
+    d.edge([(1250, 670), (1225, 670), (1225, 800), (190, 800), (190, 705)], "feedback, next version", at=(700, 800),
+           dashed=True)
+    d.legend(40, 860, [("solid", "asset & render flow"), ("dashed", "review feedback")])
+    d.note(1560, 864, "Simplified view · project and client details omitted", 11.5, "#94a3b8", "end")
+    d.save(OUT / "video-pipeline.svg")
+
+
 if __name__ == "__main__":
-    platform()
-    agent()
-    workers()
-    delivery()
-    ismart()
-    presales()
+    import sys
+    jobs = {f.__name__: f for f in (platform, agent, workers, delivery, ismart, presales, video)}
+    for name in sys.argv[1:] or jobs:
+        jobs[name]()

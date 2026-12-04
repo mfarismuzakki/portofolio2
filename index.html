@@ -171,12 +171,14 @@
                         <p class="timeline-description">
                             Jakarta, Indonesia · On-site<br>
                             A large integrated agribusiness and food producer. As a solo full-stack developer, I am responsible for:<br>
-                            • Building <a href="use-cases/pine-yield-simulator.html">Pine Yield Simulator</a> end to end: CatBoost yield forecasts, yield traceability decks and monthly emails, long-term planning and what-if simulation<br>
-                            • Building an agentic AI agent (LangChain + Amazon Bedrock, 39 read-only tools) that answers from operational data and ML inference on the web, WhatsApp and Microsoft Teams<br>
-                            • Building AI workers on Amazon Bedrock AgentCore with human approval, shown in a 3D virtual command center<br>
+                            • Building <a href="use-cases/pine-yield-simulator.html">Pine Yield Simulator</a> end to end: CatBoost yield forecasts for pineapple and banana, yield traceability decks and monthly emails, long-term planning with target feasibility and what-if simulation<br>
+                            • Extending forecasting to banana bunches (cycle and weekly models with P10 to P90 quantiles, daily pipeline, benchmark against the planning team) and ENSO-aware retraining with an admin switch<br>
+                            • Building an agentic AI agent (LangChain + Amazon Bedrock, 39 read-only tools) on the web, WhatsApp and Microsoft Teams, with model routing across Bedrock and OpenRouter and a read-only MCP server for enterprise copilots<br>
+                            • Building a hybrid command center: 7 AI agents on Amazon Bedrock AgentCore read WhatsApp group reports with a vision model, draft daily analyses for human review and post end-of-day summaries back to groups and Teams<br>
                             • Building <a href="use-cases/i-smart.html">I-Smart</a>, an irrigation planning platform with WebGIS, a planning engine and AI insights<br>
-                            • Running MLOps: monthly MAPE-gated retraining, an hourly forecast pipeline on ECS Fargate, CloudFormation and GitHub Actions CI/CD<br>
-                            • Building gold-layer data sources and integrations with SAP, the field sensor platform and Microsoft Graph
+                            • Moving source data to the enterprise data platform on Amazon Redshift with load guards, and writing forecasts back as gold-layer fact tables for Power BI<br>
+                            • Running MLOps: monthly MAPE-gated retraining, scheduled pipelines on ECS Fargate, CloudFormation and GitHub Actions CI/CD<br>
+                            • Producing <a href="use-cases/ai-video-production.html">board films, teasers and user guide videos</a> as code with HyperFrames, Gemini TTS, Veo and Lyria
                         </p>
                     </div>
                 </div>
@@ -752,6 +754,170 @@
                                 <div class="skill-dot active"></div>
                                 <div class="skill-dot active"></div>
                                 <div class="skill-dot"></div>
+                                <div class="skill-dot"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>AI Agents &amp; Cloud</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/aws-bedrock.svg" alt="Amazon Bedrock"></div>
+                            <div class="skill-name">Amazon Bedrock</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/aws-agentcore.svg" alt="Bedrock AgentCore"></div>
+                            <div class="skill-name">Bedrock AgentCore</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/model.svg" alt="LangChain &amp; LiteLLM"></div>
+                            <div class="skill-name">LangChain &amp; LiteLLM</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/code.svg" alt="MCP Servers"></div>
+                            <div class="skill-name">MCP Servers</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/aws-fargate.svg" alt="ECS Fargate"></div>
+                            <div class="skill-name">ECS Fargate</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/aws-cloudformation.svg" alt="CloudFormation"></div>
+                            <div class="skill-name">CloudFormation</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/docker.png" alt="Docker"></div>
+                            <div class="skill-name">Docker</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/github-actions.png" alt="GitHub Actions"></div>
+                            <div class="skill-name">GitHub Actions</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Video &amp; Content Production</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/code.svg" alt="HyperFrames (HTML video)"></div>
+                            <div class="skill-name">HyperFrames (HTML video)</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/model.svg" alt="Gemini TTS &amp; Whisper"></div>
+                            <div class="skill-name">Gemini TTS &amp; Whisper</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/model.svg" alt="Veo · Kling · Lyria"></div>
+                            <div class="skill-name">Veo · Kling · Lyria</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/code.svg" alt="ffmpeg"></div>
+                            <div class="skill-name">ffmpeg</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="use-cases/assets/icons/client.png" alt="Playwright recording"></div>
+                            <div class="skill-name">Playwright recording</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon"><img src="images/techstack/blender.png" alt="Storyboard &amp; motion design"></div>
+                            <div class="skill-name">Storyboard &amp; motion design</div>
+                            <div class="skill-level">
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
+                                <div class="skill-dot active"></div>
                                 <div class="skill-dot"></div>
                                 <div class="skill-dot"></div>
                             </div>
