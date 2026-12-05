@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:34Z",
+  "updated": "2026-12-05T07:56Z",
   "channels": [
     {
       "key": "makkah",
@@ -107,7 +107,7 @@
       "always": false,
       "icon": "fas fa-satellite-dish",
       "color": "ahsan",
-      "live": true
+      "live": false
     }
   ]
 }
