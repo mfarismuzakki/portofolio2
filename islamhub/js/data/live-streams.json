@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:40Z",
+  "updated": "2026-12-08T04:27Z",
   "channels": [
     {
       "key": "makkah",
@@ -79,11 +79,11 @@
       "name": "Khalid Basalamah Official",
       "desc": "Kajian langsung Ustadz Khalid Basalamah",
       "channelId": "UCJHC3VbFsp7kJ2NxPGltwiw",
-      "videoId": "uXBQLologdE",
+      "videoId": "k9EJtBR7Stc",
       "always": false,
       "logo": "assets/logo/khalid_tv.jpg",
       "color": "khalid",
-      "live": false
+      "live": true
     },
     {
       "key": "yufid",
@@ -103,7 +103,7 @@
       "name": "Ahsan TV",
       "desc": "Kajian sunnah Ahsan TV Indonesia",
       "channelId": "UC6c15GN6fw8ASTBKjODgtcw",
-      "videoId": "9V_Yqt04_oo",
+      "videoId": "_1iDDA2T47Y",
       "always": false,
       "icon": "fas fa-satellite-dish",
       "color": "ahsan",
