@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:12Z",
+  "updated": "2026-12-10T09:46Z",
   "channels": [
     {
       "key": "makkah",
@@ -83,7 +83,7 @@
       "always": false,
       "logo": "assets/logo/khalid_tv.jpg",
       "color": "khalid",
-      "live": true
+      "live": false
     },
     {
       "key": "yufid",
