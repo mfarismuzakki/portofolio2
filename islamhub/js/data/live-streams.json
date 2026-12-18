@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:43Z",
+  "updated": "2026-12-18T09:45Z",
   "channels": [
     {
       "key": "makkah",
@@ -11,7 +11,7 @@
       "always": true,
       "icon": "fas fa-kaaba",
       "color": "makkah",
-      "live": true
+      "live": false
     },
     {
       "key": "madinah",
@@ -35,7 +35,7 @@
       "always": true,
       "logo": "assets/logo/syafiq_tv.jpg",
       "color": "syafiq",
-      "live": true
+      "live": false
     },
     {
       "key": "meds",
@@ -47,7 +47,7 @@
       "always": true,
       "icon": "fas fa-tv",
       "color": "meds",
-      "live": true
+      "live": false
     },
     {
       "key": "wesal",
@@ -79,11 +79,11 @@
       "name": "Khalid Basalamah Official",
       "desc": "Kajian langsung Ustadz Khalid Basalamah",
       "channelId": "UCJHC3VbFsp7kJ2NxPGltwiw",
-      "videoId": "u65L5TzvKPo",
+      "videoId": "tsTOm7M38KI",
       "always": false,
       "logo": "assets/logo/khalid_tv.jpg",
       "color": "khalid",
-      "live": false
+      "live": true
     },
     {
       "key": "yufid",
@@ -95,7 +95,7 @@
       "always": false,
       "icon": "fas fa-play",
       "color": "yufid",
-      "live": true
+      "live": false
     },
     {
       "key": "ahsan",
