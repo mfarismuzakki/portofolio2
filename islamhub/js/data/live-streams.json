@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:29Z",
+  "updated": "2026-12-21T00:28Z",
   "channels": [
     {
       "key": "makkah",
@@ -11,7 +11,7 @@
       "always": true,
       "icon": "fas fa-kaaba",
       "color": "makkah",
-      "live": false
+      "live": true
     },
     {
       "key": "madinah",
@@ -23,7 +23,7 @@
       "always": true,
       "icon": "fas fa-mosque",
       "color": "madinah",
-      "live": false
+      "live": true
     },
     {
       "key": "srb",
@@ -35,7 +35,7 @@
       "always": true,
       "logo": "assets/logo/syafiq_tv.jpg",
       "color": "syafiq",
-      "live": false
+      "live": true
     },
     {
       "key": "meds",
@@ -47,7 +47,7 @@
       "always": true,
       "icon": "fas fa-tv",
       "color": "meds",
-      "live": false
+      "live": true
     },
     {
       "key": "wesal",
@@ -91,11 +91,11 @@
       "name": "Yufid.TV",
       "desc": "Kajian dan ceramah Islam Yufid",
       "channelId": "UCX-4mrOc5r691SzDhHtkOgw",
-      "videoId": "vZvyC8FaSqI",
+      "videoId": "_zELC6txthY",
       "always": false,
       "icon": "fas fa-play",
       "color": "yufid",
-      "live": false
+      "live": true
     },
     {
       "key": "ahsan",
@@ -103,11 +103,11 @@
       "name": "Ahsan TV",
       "desc": "Kajian sunnah Ahsan TV Indonesia",
       "channelId": "UC6c15GN6fw8ASTBKjODgtcw",
-      "videoId": "7H1ciM3Za2E",
+      "videoId": "3egsCSr88Uo",
       "always": false,
       "icon": "fas fa-satellite-dish",
       "color": "ahsan",
-      "live": false
+      "live": true
     }
   ]
 }
