@@ -27,11 +27,17 @@
 
 <article class="feature"><span class="feature-index">03</span><h3>Calendar & versioned plans</h3><p>Daily calendars and monthly zones connect planning to execution. Draft and published versions support revisions while preserving a clear planning workflow.</p></article>
 
-<article class="feature"><span class="feature-index">04</span><h3>Agentic AI chatbot</h3><p>Ask about plans, harvest locations, actual irrigation, water or fuel use. The read-only LangChain / Bedrock assistant queries application data, produces charts, exports Excel and searches the user guide.</p></article>
+<article class="feature"><span class="feature-index">04</span><h3>Agentic AI chatbot</h3><p>Ask about plans, harvest locations, actual irrigation, water or fuel use. The read-only LangChain / Bedrock assistant queries application data with a guarded SQL tool, reads attached files, produces charts, exports Excel and searches the user guide. It also computes the water balance per plantation group.</p></article>
 
 <article class="feature"><span class="feature-index">05</span><h3>Monitoring & AI insights</h3><p>A dedicated monitoring page compares planned and actual irrigation, area coverage, fuel and water consumption, rainfall, and daily trends. Period-based AI insights summarize weekly, month-to-date and year-to-date performance.</p></article>
 
 <article class="feature"><span class="feature-index">06</span><h3>Integrated & scoped access</h3><p>Excel imports, GeoJSON and CropX synchronization connect source data. Entra ID SSO, local accounts and role-based Plantation Group scope organize access for administrators and operators.</p></article>
+
+<article class="feature"><span class="feature-index">07</span><h3>Agritech sensor sync</h3><p>A scheduled pipeline pulls reservoir volume, station rainfall and evapotranspiration from the agritech platform, with a pipeline admin page to watch runs and re-run a day.</p></article>
+
+<article class="feature"><span class="feature-index">08</span><h3>MCP for enterprise copilots</h3><p>A read-only MCP server exposes the same water data to Microsoft Copilot Studio agents, so the company’s copilots and the command center answer from the application instead of a copy.</p></article>
+
+<article class="feature"><span class="feature-index">09</span><h3>Responsive on mobile</h3><p>Maps, calendars and monitoring tables adapt to a phone screen, so field supervisors can check the plan and the actuals on site.</p></article>
 </div></section>
 
 <section class="story-section" id="assistant"><p class="section-number">03 / CONVERSATIONAL AI</p><h2>An assistant connected to the system.</h2><div class="ai-panel"><p class="eyebrow">Example request</p><blockquote>“Show this month’s irrigation realization and compare fuel use by engine.”</blockquote><p>The assistant selects data tools, reads recorded operational values and creates a chart or Excel export when requested. Its tools are read-only: changes to plans and actual records go through the application’s controlled interface.</p><div class="steps"><div class="step"><b>01</b>Understand the data request</div><div class="step"><b>02</b>Read operational records</div><div class="step"><b>03</b>Generate chart or Excel</div><div class="step"><b>04</b>Explain results in context</div></div></div></section>

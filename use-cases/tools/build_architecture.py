@@ -391,8 +391,73 @@ def video():
     d.save(OUT / "video-pipeline.svg")
 
 
+def hcc():
+    d = Diagram(1600, 930, "Hybrid command center · end-of-day report",
+                "From field chat and enterprise systems to one reviewed daily report",
+                "Agents read WhatsApp reports and pull system data, the orchestrator compiles one report per group, people approve it.")
+    top, h = 140, 660
+    d.zone(40, top, 290, h, "Sources", "users")
+    d.zone(350, top, 820, h, "HCC service on AWS", "aws", icon="aws-fargate")
+    d.zone(1200, top, 360, h, "Review & delivery", "data")
+
+    rows = [("whatsapp", "Field WhatsApp groups", "photos of forms & notes"),
+            ("erp", "ERP", "harvest, land, lab results"),
+            ("client", "Farm management", "activities & plans"),
+            ("weather", "Agritech sensors", "rain, soil moisture, ET0"),
+            ("aws-redshift", "Data platform", "Redshift · read-only"),
+            ("django", "Yield & water apps", "forecasts, irrigation")]
+    for i, (ic, title, sub) in enumerate(rows):
+        cy = 220 + i * 100
+        d.row(60, cy, ic, title, sub, w=250)
+        if i:
+            d.mid.append(f'<polyline points="310,{cy} 335,{cy} 335,775 640,775 640,365" fill="none" stroke="#475569"'
+                         f' stroke-width="1.7" stroke-linejoin="round"/>')
+
+    gw = d.row(375, 220, "whatsapp", "WhatsApp gateway", "listens to report groups", w=250)
+    d.box(375, 290, 250, 160, ("Vision extraction", "image to strict JSON"),
+          ["checklist per report type", "flags missing reports", "keeps the source photo"], icon="model")
+    agents = [("Irrigation agent", "watering & rain"), ("Land prep agent", "plan vs actual"),
+              ("Soil & lab agent", "pH and lab data"), ("Data agent", "listing & projections")]
+    for i, (title, sub) in enumerate(agents):
+        cy = 220 + i * 90
+        d.row(655, cy, "aws-bedrock", title, sub, w=230)
+        d.edge([(640, cy), (655, cy)])
+        d.edge([(885, cy), (900, cy), (900, 270), (915, 270)])
+    d.mid.append('<polyline points="640,365 640,220" fill="none" stroke="#475569" stroke-width="1.7"/>')
+    d.box(915, 185, 230, 175, ("Orchestrator", "compiles one EOD per group"),
+          ["cutoff per group", "one fact, one place", "number guard"], icon="aws-agentcore")
+    d.row(915, 470, "users", "Human review", "task board · approve", w=230, accent="#0f7a53")
+
+    d.row(375, 620, "aws-cloudwatch", "Audit trail", "JSON log per step", w=250)
+    d.row(375, 720, "aws-secrets", "Secrets Manager", "no keys in code", w=250)
+    d.row(655, 620, "aws-ecs", "Own service on ECS Fargate", "own database, shared load balancer", w=490)
+    d.row(655, 720, "aws-codebuild", "CI/CD", "GitHub to CodeBuild, ECR and ECS", w=490)
+
+    outs = [("whatsapp", "WhatsApp CC groups", "3-image EOD album"),
+            ("ms-teams", "Teams channels", "summary & follow-ups"),
+            ("ms-bot", "Copilot Studio agents", "same tools through MCP"),
+            ("users", "Field deputies", "check and act")]
+    for i, (ic, title, sub) in enumerate(outs):
+        cy = 220 + i * 110
+        d.row(1220, cy, ic, title, sub, w=320)
+        d.edge([(1145, 470), (1180, 470), (1180, cy), (1220, cy)])
+
+    d.edge([(310, 220), gw["l"]], step=1, at=(342, 196))
+    d.edge([gw["b"], (500, 290)])
+    d.mid.append('<polyline points="625,370 640,370" fill="none" stroke="#475569" stroke-width="1.7"/>')
+    d.note(645, 788, "system data, read-only", 11.5, "#64748b")
+    d.edge([(1030, 360), (1030, 435)], "draft", at=(1030, 398), dashed=True, step=2)
+
+    d.zone(40, 820, 1520, 80, "Governance", "gov")
+    x = 64
+    for c in ["read-only tools", "number guard", "chart honesty check", "people approve every send",
+              "audit trail", "Secrets Manager", "infrastructure as code"]:
+        x += d.chip(x, 860, c, "#ffffff", "#334155", "#d9e1ec") + 12
+    d.save(OUT / "hcc-architecture.svg")
+
+
 if __name__ == "__main__":
     import sys
-    jobs = {f.__name__: f for f in (platform, agent, workers, delivery, ismart, presales, video)}
+    jobs = {f.__name__: f for f in (platform, agent, workers, delivery, ismart, presales, video, hcc)}
     for name in sys.argv[1:] or jobs:
         jobs[name]()
