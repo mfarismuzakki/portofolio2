@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:23Z",
+  "updated": "2026-12-23T10:16Z",
   "channels": [
     {
       "key": "makkah",
@@ -79,11 +79,11 @@
       "name": "Khalid Basalamah Official",
       "desc": "Kajian langsung Ustadz Khalid Basalamah",
       "channelId": "UCJHC3VbFsp7kJ2NxPGltwiw",
-      "videoId": "adZrEJqF2LU",
+      "videoId": "uttX-xH5LMU",
       "always": false,
       "logo": "assets/logo/khalid_tv.jpg",
       "color": "khalid",
-      "live": false
+      "live": true
     },
     {
       "key": "yufid",
